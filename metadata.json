@@ -1,0 +1,6 @@
+{
+  "name": "AI Resume Analyzer",
+  "description": "An intelligent SaaS resume analysis & career intelligence platform featuring real-time parsing, custom ATS scores, skill gap visualization, and detailed Gemini-powered recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
